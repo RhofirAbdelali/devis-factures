@@ -61,11 +61,11 @@ cd frontend && npm test     # 6 tests
 
 Interface :
 
-![Documents](docs/documents.png)
+![Documents](docs/5-documents.png)
 
 Export PDF d'un devis :
 
-![PDF](docs/devis-pdf.png)
+![PDF](docs/7-devis-pdf.png)
 
 ## Limites
 
